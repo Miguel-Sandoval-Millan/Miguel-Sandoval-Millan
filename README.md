@@ -1,6 +1,6 @@
-<!-- Banner superior dinámico -->
+<!-- Banner superior limpio y de carga garantizada -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Miguel%20Sandoval%20Mill%C3%A1n&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Actuar%C3%ADa%20%26%20Ciencia%20de%20Datos%20%7C%20Modelado%20Estoc%C3%A1stico%20y%20Riesgos&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=170&section=header&text=Miguel%20Sandoval%20Millan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Actuaria%20y%20Ciencia%20de%20Datos%20-%20Modelado%20Estocastico%20y%20Riesgos&descAlignY=62&descSize=15" width="100%" />
 </div>
 
 <p align="center">
@@ -53,20 +53,13 @@ Busco desarrollarme en áreas de **Ciencia de Datos, Análisis Cuantitativo, Ges
 
 Proyectos desarrollados con fundamento teórico formal, código limpio reproducible y orientación a negocio:
 
-| Proyecto | Área de Aplicación | Stack Principal | Acceso |
+| Proyecto | Área de Aplicación | Stack Principal | Repositorio |
 | :--- | :--- | :--- | :---: |
-| **1. Sistema de Gestión de Inventarios y Pronóstico de Demanda** | Ingeniería de Datos y Analítica de Negocio | `SQLite` · `SQL` · `ACID` · `Triggers` | [🔗 Ver Repo](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql) |
-| **2. Modelado Estocástico del IPC México** | Finanzas Cuantitativas y Simulación | `Python` · `Monte Carlo` · `Markov` | [🔗 Ver Repo](https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo) |
-| **3. Scoring de Riesgo Crediticio y Pérdida Esperada** | Riesgos Financieros y Machine Learning | `Python` · `Scikit-Learn` · `Basilea` | [🔗 Ver Repo](https://github.com/Miguel-Sandoval-Millan/scoring-riesgo-crediticio-ml) |
+| **1. Gestión de Inventarios y Pronóstico de Demanda** | Ingeniería de Datos y Analítica | `SQLite` · `SQL` · `ACID` | [![Ver Repo](https://img.shields.io/badge/Ver_Repo-1e3a8a?style=flat-square&logo=github)](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql) |
+| **2. Modelado Estocástico del IPC México** | Finanzas Cuantitativas | `Python` · `Monte Carlo` · `Markov` | [![Ver Repo](https://img.shields.io/badge/Ver_Repo-1e3a8a?style=flat-square&logo=github)](https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo) |
+| **3. Scoring de Riesgo Crediticio con ML** | Riesgos Financieros | `Python` · `Scikit-Learn` · `Basilea` | [![Ver Repo](https://img.shields.io/badge/Ver_Repo-1e3a8a?style=flat-square&logo=github)](https://github.com/Miguel-Sandoval-Millan/scoring-riesgo-crediticio-ml) |
 
 ---
-
-### 📊 Actividad y Métricas en GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Miguel-Sandoval-Millan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miguel-Sandoval-Millan&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=90&section=footer" width="100%" />

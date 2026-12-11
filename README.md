@@ -15,7 +15,7 @@
 
 Estudiante de **5.º semestre de Actuaría y Ciencia de Datos**, enfocado en transformar datos complejos en decisiones estratégicas mediante modelado estadístico, procesos estocásticos, ingeniería de bases de datos y aprendizaje automático.
 
-Busco desarrollarme en áreas de **Ciencia de Datos, Análisis Cuantitativo, Gestión de Riesgos o Sector Asegurador y Financiero**, aportando soluciones reproducibles que integren el rigor matemático actuarial con herramientas modernas de análisis de datos.
+Busco desarrollarme en áreas de **Ciencia de Datos y Análisis Cuantitativo**, aportando soluciones reproducibles que integren herramientas modernas de análisis de datos.
 
 ---
 
